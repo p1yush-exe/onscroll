@@ -152,8 +152,8 @@ const socialLinks = [
 
 export default function ContactFooter() {
   return (
-    <footer className="relative w-full ">
-		<div className="relative w-full h-screen sm:h-100 md:h-100 lg:h-100 flex flex-col items-center justify-between ">
+    <footer className="relative w-full">
+		<div className="relative w-full h-full sm:h-100 md:h-100 lg:h-100 flex flex-col items-center justify-between ">
      {/* Background */}
      <Image
        src="/images/ContactUs/bg.png"
