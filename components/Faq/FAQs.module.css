@@ -1,0 +1,165 @@
+
+@font-face {
+    font-family: "Lexend Deca";
+    src: url("/fonts/Lexend_Deca/LexendDeca-VariableFont_wght.ttf") format("truetype");
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image: url("./images/FAQ.png");
+
+    position: relative;
+    z-index: 10;
+    width: 100vw;
+    background-size: cover;
+    min-height: 100vh;
+    height: fit-content;
+}
+
+.center {
+    height: 100%;
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    margin-block: 5rem 8rem;
+    justify-content: center;
+}
+
+.accordion {
+    border: 2.5px solid #000;
+    box-shadow: 5px 5px 2.5px 0px rgba(0, 0, 0, 0.75);
+    -webkit-box-shadow: 5px 5px 2.5px 0px rgba(0, 0, 0, 0.75);
+    -moz-box-shadow: 5px 5px 2.5px 0px rgba(0, 0, 0, 0.75);
+    border-radius: 15px;
+    margin: 5px 0;
+    background-color: #fff;
+    padding: 15px;
+    height: fit-content;
+    width: 100%;
+}
+
+
+.heading {
+    font-family: "Lexend Deca";
+    font-size: clamp(7rem, 4vw, 10rem);
+    color: #FFF992;
+    font-weight: bold;
+    text-shadow: -2px 2px 0 #000,
+    -1px 2px 0 #000,
+    2px -1px 0 #000,
+    -1px -1px 0 #000;
+}
+
+.accdiv {
+    display: flex;
+    grid-gap: 30px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.half {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "RocknRoll One", sans-serif;
+    font-weight:800;
+    font-style: normal;
+    height: 60px;
+    color: black;
+}
+
+.header h2 {
+    font-size: clamp(0.9rem, 1.5vw, 1rem);
+    margin-right: 10px;
+}
+
+.toggleButton {
+    background-color: #ff8800;
+    border: none;
+    color: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    line-height: 1;
+    min-height: 30px;
+    min-width: 30px;;
+}
+
+.content {
+    overflow: hidden; /* Prevent content overflow */
+    max-height: 0; /* Collapse content initially */
+    opacity: 0; /* Hide the content initially */
+    transition: max-height 0.5s ease, opacity 0.5s ease; /* Smooth transition for height and opacity */
+    font-family: "Lexend Deca", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: black;
+}
+
+.content.open {
+    max-height: 500px; /* Arbitrary large height to allow for smooth expansion */
+    opacity: 1;
+}
+
+/* Specific font */
+.rocknroll-one-regular {
+    font-family: "RocknRoll One", sans-serif;
+    font-weight: 400;
+    font-style: bold;
+}
+
+.content p {
+    font-size: clamp(0.85rem, 1.75vw, 1.25rem);
+    margin-top: 10px;
+}
+
+.faqGradientBridge {
+  height: 3rem;
+  width: 100%;
+
+  background: linear-gradient(to bottom,  transparent 0%, #9e110a 60%);
+  position: absolute;
+  bottom: 0;
+  z-index: 5;
+  margin-top: -40px; /* overlap for smooth blend */
+}
+
+
+@media screen and (max-width: 760px) {
+    .accdiv {
+        grid-template-columns: 1fr;
+        grid-gap: 10px;
+    }
+
+    .header {
+        height: fit-content;
+    }
+
+}
+
+@media screen and (max-width: 900px) {
+
+    .accdiv {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-gap: 10px;
+    }
+
+}
